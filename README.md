@@ -67,4 +67,8 @@ One representative loss size hides large losses and cap effects. Prevention is h
 
 To run it locally, download `index.html` and open it in a browser.
 
-<sub>AI assisted with sources, drafting, building and checking the calculations. No sponsor: no bank, regulator, payment network or partner.</sub>
+## AI use
+
+Built with the help of AI, used to study the data and support the research work.
+
+No bank, regulator, payment network or partner sponsors this project.
