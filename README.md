@@ -69,6 +69,6 @@ To run it locally, download `index.html` and open it in a browser.
 
 ## AI use
 
-Built with the help of AI, used to study the data and support the research work.
+This project was built with the help of AI, which was used to study the data and support the research.
 
 No bank, regulator, payment network or partner sponsors this project.
